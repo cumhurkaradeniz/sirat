@@ -66,7 +66,7 @@ The interface and content automatically detect your OS language or can be switch
 ### 1. Universal Linux Installer / Evrensel Linux Kurulumu (Ubuntu, Debian, Fedora, Arch, openSUSE)
 
 ```bash
-git clone https://github.com
+git clone https://github.com/cumhurkaradeniz/sirat/archive/refs/heads/main.zip
 cd sirat
 bash install.sh
 ```
